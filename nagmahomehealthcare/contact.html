@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact Nagma Home Health Care - Rehan Baig, Phone: 9008088127, Email: Rehanbaig55587@gmail.com. 24/7 support for home healthcare services in Bengaluru.">
+    <title>Contact Us - Nagma Home Health Care</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- 3D Animated Background Shapes -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+    </div>
+
+    <!-- Floating Navigation Pill -->
+    <header class="header">
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpg" alt="Nagma Home Health Care Logo" class="logo-img">
+                <div class="logo-text">
+                    <span class="brand-name">Nagma</span>
+                    <span class="brand-tagline">Home Health Care</span>
+                </div>
+            </a>
+
+            <nav class="nav">
+                <div class="city-selector">
+                    <span>📍</span>
+                    <select id="citySelect">
+                        <option value="bengaluru">Bengaluru</option>
+                        <option value="mumbai" disabled>Mumbai (Coming Soon)</option>
+                        <option value="delhi" disabled>Delhi (Coming Soon)</option>
+                    </select>
+                </div>
+
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="book-service.html" class="nav-link">Services</a></li>
+                    <li><a href="join-us.html" class="nav-link">Join Us</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact Us</a></li>
+                    <li><a href="book-service.html" class="btn btn-primary btn-sm">Book Now</a></li>
+                </ul>
+
+                <div class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero">
+        <div class="particles">
+            <div class="particle" style="left: 15%; animation-delay: 0s;"></div>
+            <div class="particle" style="left: 35%; animation-delay: 2.5s;"></div>
+            <div class="particle" style="left: 55%; animation-delay: 1s;"></div>
+            <div class="particle" style="left: 75%; animation-delay: 3.5s;"></div>
+            <div class="particle" style="left: 90%; animation-delay: 2s;"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1>Contact Us</h1>
+                <p>We're here to help 24/7 - Reach out anytime</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="text-gradient">Get In Touch</h2>
+                <p>Contact us for any queries or assistance</p>
+            </div>
+
+            <div class="grid grid-3">
+                <div class="card glass-hover text-center">
+                    <div class="card-icon" style="margin: 0 auto;">📞</div>
+                    <h3 class="card-title">Call Us</h3>
+                    <p class="card-text"><strong>Rehan Baig</strong></p>
+                    <a href="tel:9008088127" class="btn btn-primary mt-3">9008088127</a>
+                </div>
+
+                <div class="card glass-hover text-center">
+                    <div class="card-icon" style="margin: 0 auto;">📧</div>
+                    <h3 class="card-title">Email Us</h3>
+                    <p class="card-text">Send us your queries</p>
+                    <a href="mailto:Rehanbaig55587@gmail.com" class="btn btn-primary mt-3">Rehanbaig55587@gmail.com</a>
+                </div>
+
+                <div class="card glass-hover text-center">
+                    <div class="card-icon" style="margin: 0 auto;">💬</div>
+                    <h3 class="card-title">WhatsApp</h3>
+                    <p class="card-text">Quick chat support</p>
+                    <a href="https://wa.me/919008088127" target="_blank" class="btn btn-secondary mt-3">Chat on
+                        WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="section bg-light">
+        <div class="container">
+            <div style="max-width: 700px; margin: 0 auto;">
+                <div class="card glass-hover">
+                    <h2 class="text-center mb-4 text-gradient">Send Us a Message</h2>
+                    <p class="text-center mb-5">Fill out the form and we'll get back to you within 24 hours</p>
+
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName" class="form-label required">Full Name</label>
+                            <input type="text" id="contactName" class="form-input" placeholder="Enter your full name"
+                                required>
+                            <span class="form-error">This field is required</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactPhone" class="form-label required">Phone Number</label>
+                            <input type="tel" id="contactPhone" class="form-input" placeholder="10-digit mobile number"
+                                required>
+                            <span class="form-error">Please enter a valid 10-digit phone number</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactEmail" class="form-label required">Email Address</label>
+                            <input type="email" id="contactEmail" class="form-input"
+                                placeholder="your.email@example.com" required>
+                            <span class="form-error">Please enter a valid email address</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject" class="form-label required">Subject</label>
+                            <select id="subject" class="form-select" required>
+                                <option value="">Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="service">Service Information</option>
+                                <option value="booking">Booking Assistance</option>
+                                <option value="career">Career Opportunities</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="complaint">Complaint</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <span class="form-error">Please select a subject</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactMessage" class="form-label required">Message</label>
+                            <textarea id="contactMessage" class="form-textarea"
+                                placeholder="Tell us how we can help you..." required></textarea>
+                            <span class="form-error">Please enter your message</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Location & Support -->
+    <section class="section">
+        <div class="container">
+            <div class="grid grid-2">
+                <div class="card glass-hover">
+                    <div class="card-icon">📍</div>
+                    <h3 class="card-title">Service Location</h3>
+                    <p class="card-text">
+                        <strong>Currently Serving:</strong><br>
+                        Bengaluru, Karnataka, India
+                    </p>
+                    <p class="card-text mt-3">
+                        <strong>Coming Soon:</strong><br>
+                        Mumbai, Delhi, and other major cities
+                    </p>
+                </div>
+
+                <div class="card glass-hover">
+                    <div class="card-icon">⏰</div>
+                    <h3 class="card-title">24/7 Support</h3>
+                    <p class="card-text">
+                        Our support team is available round-the-clock to assist you with any healthcare needs,
+                        emergencies, or queries.
+                    </p>
+                    <p class="card-text mt-3">
+                        <strong>Response Time:</strong><br>
+                        We respond to all inquiries within 24 hours
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="text-gradient">Frequently Asked Questions</h2>
+            </div>
+
+            <div style="max-width: 900px; margin: 0 auto;">
+                <div class="card glass-hover mb-3">
+                    <h4 class="text-gradient">How quickly can I get a healthcare professional?</h4>
+                    <p class="card-text">We typically arrange services within 24-48 hours of booking. For urgent
+                        requirements, please call us directly at 9008088127.</p>
+                </div>
+
+                <div class="card glass-hover mb-3">
+                    <h4 class="text-gradient">Are your healthcare professionals verified?</h4>
+                    <p class="card-text">Yes, all our professionals undergo thorough background verification,
+                        certification checks, and are trained to maintain the highest standards of care.</p>
+                </div>
+
+                <div class="card glass-hover mb-3">
+                    <h4 class="text-gradient">What are your service charges?</h4>
+                    <p class="card-text">Our charges vary based on the service type and duration. We provide transparent
+                        pricing before service confirmation with no hidden charges.</p>
+                </div>
+
+                <div class="card glass-hover mb-3">
+                    <h4 class="text-gradient">Can I cancel or reschedule a booking?</h4>
+                    <p class="card-text">Yes, you can cancel or reschedule. Please refer to our <a
+                            href="refund-policy.html" style="color: var(--neon-cyan);">Cancellation & Refund
+                            Policy</a> for details.</p>
+                </div>
+
+                <div class="card glass-hover mb-3">
+                    <h4 class="text-gradient">Do you provide services outside Bengaluru?</h4>
+                    <p class="card-text">Currently, we serve Bengaluru. We're expanding to Mumbai, Delhi, and other
+                        cities soon. Contact us to know when we'll be in your city.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Nagma Home Health Care</h3>
+                    <p>Providing compassionate and professional home healthcare services with dignity and trust.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="index.html" class="footer-link">Home</a>
+                        <a href="about.html" class="footer-link">About Us</a>
+                        <a href="book-service.html" class="footer-link">Services</a>
+                        <a href="join-us.html" class="footer-link">Join Us</a>
+                        <a href="contact.html" class="footer-link">Contact</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <div class="footer-links">
+                        <a href="privacy-policy.html" class="footer-link">Privacy Policy</a>
+                        <a href="terms.html" class="footer-link">Terms & Conditions</a>
+                        <a href="refund-policy.html" class="footer-link">Cancellation & Refund</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <div class="footer-links">
+                        <p>📞 9008088127</p>
+                        <p>📧 Rehanbaig55587@gmail.com</p>
+                        <p>📍 Bengaluru, India</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nagma Home Health Care. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/919008088127" target="_blank" class="floating-btn whatsapp" title="WhatsApp">💬</a>
+        <a href="tel:9008088127" class="floating-btn call" title="Call Now">📞</a>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
